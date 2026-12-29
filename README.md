@@ -75,3 +75,7 @@ GOOS=windows GOARCH=amd64 go build -trimpath -o TabletSpeaker.exe .
 ```
 
 **Tablet app:** the app has no dependencies beyond the Android SDK, so it builds without Gradle. `android/build.sh` runs `aapt2`, `javac`, `d8` and `apksigner` from an installed SDK (platform 29, any recent build-tools). The released APK is signed with a debug key.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
