@@ -1,0 +1,6 @@
+out/
+build/
+tools/
+*.apk
+*.exe
+*.idsig
